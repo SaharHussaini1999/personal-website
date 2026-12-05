@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahar Hussaini — Personal website</title>
+  <meta name="description" content="Sahar Hussaini, Computer Systems and Software student at KBTU: education, subjects, activities, projects and plans.">
+  <meta name="theme-color" content="#0b0d0c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Sahar Hussaini">SH</a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+        <a href="#activities" data-i18n="nav.activities">Activities</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#plans" data-i18n="nav.plans">Plans</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" data-i18n-aria="lang.label" aria-label="Choose language">
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="ru" lang="ru">РУС</button>
+          <button type="button" data-lang="fa" lang="fa-AF">دری</button>
+        </div>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="nav.menu" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow" data-i18n="hero.hello">Hello, I'm</p>
+          <h1 data-i18n="hero.name">Sahar Hussaini</h1>
+          <p class="role" data-i18n="hero.role">Computer Systems and Software student · KBTU · 3rd year</p>
+          <p class="tagline" data-i18n="hero.tagline">Good things take time.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects" data-i18n="hero.btnProjects">See my projects</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.btnContact">Contact me</a>
+          </div>
+        </div>
+        <div class="hero-photo reveal">
+          <img src="assets/sahar.jpg" width="480" height="600" fetchpriority="high" decoding="async" data-i18n-alt="hero.photoAlt" alt="Sahar Hussaini at KBTU">
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container narrow reveal">
+        <h2 data-i18n="about.title">About me</h2>
+        <p class="lead" data-i18n="about.text"></p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section alt" id="education">
+      <div class="container">
+        <h2 class="reveal" data-i18n="edu.title">Education</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="time" data-i18n="edu.kbtu.time"></span>
+            <h3 data-i18n="edu.kbtu.name"></h3>
+            <p data-i18n="edu.kbtu.degree"></p>
+          </li>
+          <li class="reveal">
+            <span class="time" data-i18n="edu.kpu.time"></span>
+            <h3 data-i18n="edu.kpu.name"></h3>
+            <p data-i18n="edu.kpu.degree"></p>
+          </li>
+          <li class="reveal">
+            <span class="time" data-i18n="edu.school.time"></span>
+            <h3 data-i18n="edu.school.name"></h3>
+            <p data-i18n="edu.school.degree"></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Subjects -->
+    <section class="section" id="subjects">
+      <div class="container">
+        <h2 class="reveal" data-i18n="subj.title">What I've learned</h2>
+        <p class="section-intro reveal" data-i18n="subj.intro"></p>
+        <div class="card-grid">
+          <article class="card reveal"><span class="card-num">01</span><h3 data-i18n="subj.cpp.name"></h3><p data-i18n="subj.cpp.text"></p></article>
+          <article class="card reveal"><span class="card-num">02</span><h3 data-i18n="subj.algo.name"></h3><p data-i18n="subj.algo.text"></p></article>
+          <article class="card reveal"><span class="card-num">03</span><h3 data-i18n="subj.math.name"></h3><p data-i18n="subj.math.text"></p></article>
+          <article class="card reveal"><span class="card-num">04</span><h3 data-i18n="subj.db.name"></h3><p data-i18n="subj.db.text"></p></article>
+          <article class="card reveal"><span class="card-num">05</span><h3 data-i18n="subj.pol.name"></h3><p data-i18n="subj.pol.text"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="section alt" id="activities">
+      <div class="container">
+        <h2 class="reveal" data-i18n="act.title">Achievements and activities</h2>
+        <div class="card-grid">
+          <article class="card reveal"><span class="badge" data-i18n="act.badgeCert"></span><h3 data-i18n="act.japan.title"></h3><p data-i18n="act.japan.text"></p></article>
+          <article class="card reveal"><span class="badge" data-i18n="act.badgeCert"></span><h3 data-i18n="act.sdg.title"></h3><p data-i18n="act.sdg.text"></p></article>
+          <article class="card reveal"><h3 data-i18n="act.culture.title"></h3><p data-i18n="act.culture.text"></p></article>
+          <article class="card reveal"><h3 data-i18n="act.teach.title"></h3><p data-i18n="act.teach.text"></p></article>
+          <article class="card reveal"><h3 data-i18n="act.photo.title"></h3><p data-i18n="act.photo.text"></p></article>
+          <article class="card reveal"><h3 data-i18n="act.avisar.title"></h3><p data-i18n="act.avisar.text"></p></article>
+        </div>
+
+        <h3 class="sub-title reveal" data-i18n="hobby.title">Hobbies</h3>
+        <ul class="chips reveal">
+          <li data-i18n="hobby.reading"></li>
+          <li data-i18n="hobby.news"></li>
+          <li data-i18n="hobby.volleyball"></li>
+          <li data-i18n="hobby.martial"></li>
+          <li data-i18n="hobby.cooking"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="reveal" data-i18n="proj.title">Projects</h2>
+        <div class="project-grid">
+          <article class="project reveal">
+            <span class="project-tag">UX / UI · Figma</span>
+            <h3 data-i18n="proj.goli.title"></h3>
+            <p data-i18n="proj.goli.text"></p>
+            <a class="link-arrow" href="https://www.figma.com/design/7yjb0u9i0MNgdMBhiFOIHT/GOLI-SIB_Collection" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.goli.link"></span> <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="project reveal">
+            <span class="project-tag">HTML · CSS · JavaScript</span>
+            <h3 data-i18n="proj.site.title"></h3>
+            <p data-i18n="proj.site.text"></p>
+            <a class="link-arrow" href="https://github.com/SaharHussaini1999" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.site.link"></span> <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+
+        <div class="skills reveal">
+          <div>
+            <h3 data-i18n="skills.tech">Technical</h3>
+            <ul class="chips">
+              <li dir="ltr">Python</li><li dir="ltr">C++</li><li dir="ltr">HTML</li><li dir="ltr">CSS</li><li dir="ltr">Figma</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.lang">Languages</h3>
+            <ul class="chips">
+              <li data-i18n="skills.dari"></li><li data-i18n="skills.english"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plans -->
+    <section class="section alt" id="plans">
+      <div class="container narrow reveal">
+        <h2 data-i18n="plans.title">Future plans</h2>
+        <p class="lead" data-i18n="plans.text"></p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container narrow reveal">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.text"></p>
+        <div class="contact-links">
+          <a class="contact-card" href="mailto:saharhussaini404@gmail.com">
+            <span class="contact-label" data-i18n="contact.email">Email</span>
+            <span class="contact-value" dir="ltr">saharhussaini404@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://github.com/SaharHussaini1999" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value" dir="ltr">github.com/SaharHussaini1999</span>
+          </a>
+          <a class="contact-card" href="https://www.figma.com/design/7yjb0u9i0MNgdMBhiFOIHT/GOLI-SIB_Collection" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">Figma</span>
+            <span class="contact-value" dir="ltr">GOLI SIB Collection</span>
+          </a>
+        </div>
+        <div class="privacy">
+          <h3 data-i18n="privacy.title">Privacy</h3>
+          <p data-i18n="privacy.text"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.text">© 2026 Sahar Hussaini</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

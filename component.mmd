@@ -1,0 +1,39 @@
+classDiagram
+  class index_html {
+    +header: logo, nav, language switch, menu button
+    +main: 7 sections
+    +footer
+    +data-i18n attributes
+  }
+  class style_css {
+    +CSS variables (black + green theme)
+    +responsive layout (920px, 760px)
+    +RTL support (logical properties)
+    +reveal animation, reduced motion
+  }
+  class i18n_js {
+    +I18N.en : 82 keys
+    +I18N.fa : 82 keys
+    +I18N.ru : 82 keys
+  }
+  class main_js {
+    +pickStartLang()
+    +applyLang(lang)
+    +readSavedLang() / saveLang()
+    +mobile menu open / close
+    +IntersectionObserver animations
+  }
+  class assets {
+    +sahar.jpg
+    +favicon.svg
+  }
+  class htaccess {
+    +force HTTPS
+    +security headers
+  }
+  index_html --> style_css : links
+  index_html --> i18n_js : loads first
+  index_html --> main_js : loads second
+  main_js ..> i18n_js : reads texts
+  index_html --> assets : uses
+  htaccess ..> index_html : protects (server)

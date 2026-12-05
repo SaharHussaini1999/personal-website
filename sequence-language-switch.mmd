@@ -1,0 +1,20 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant M as main.js
+  participant D as i18n.js (I18N dictionary)
+  participant LS as localStorage
+  V->>B: Opens the website
+  B->>M: Run script
+  M->>M: pickStartLang(): ?lang= in URL, then saved choice, then browser language, else EN
+  M->>LS: getItem("sahar-site-lang")
+  LS-->>M: saved language or null
+  M->>D: Read texts for the chosen language
+  M->>B: Set html lang + dir, title, meta description, all [data-i18n] texts
+  V->>B: Clicks "دری"
+  B->>M: click event (data-lang="fa")
+  M->>D: Read Dari texts
+  M->>B: lang="fa-AF", dir="rtl", replace all texts
+  M->>LS: setItem("sahar-site-lang", "fa")
+  M->>B: history.replaceState(?lang=fa)
+  B-->>V: Page shown in Dari, right to left
